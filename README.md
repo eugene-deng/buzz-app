@@ -1,0 +1,1 @@
+Evidence for block/buzz-app#4131: annotated macOS workstation recordings of a Codex agent after a provider invalid_request_error (Audio input is not available). main-sticky = base ed0ec8a2eeb4 (bug: every later mention fails). branch-fresh = 344fccf62d83 (fix: next mention starts a fresh Codex session).
